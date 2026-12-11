@@ -5,7 +5,7 @@ description: "Who we are: Castle Robotics FRC Team 6498, our mission, and the FI
 
 ## Castle Robotics FRC 6498 Team
 
-![Castle Robotics logo](images/brand/logo.png "right")
+![Castle Robotics logo](images/brand/logo.webp "right")
 
 Founded in 2016, FRC Team 6498 is located at Castle High School in Newburgh, Indiana. As an award-winning team, we work to cultivate excitement, understanding, passion, and skill in STEAM through the *FIRST* Robotics program. We seek to foster skills in students through teamwork, community outreach, public speaking, critical thinking, and unique experiences while demonstrating Gracious Professionalism in all we do.
 

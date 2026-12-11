@@ -13,7 +13,7 @@ disableKinds = ["taxonomy", "term", "rss"]
   email = "castlerobotics6498@gmail.com"
   phone = "(812) 853-3331"
   founded = 2016
-  logo = "images/brand/logo.png"
+  logo = "images/brand/logo.webp"
 
   [[params.social]]
     name = "Facebook"

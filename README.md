@@ -34,7 +34,7 @@ GitHub's own web editor (press `.` on the repository page) also works for quick 
 Regular paragraph with **bold**, *italic* and a [link](/join-us/).
 
 ![Description of the image](images/pages/photo.jpg)          full-width image
-![Description of the image](images/brand/logo.png "right")   small image floated right
+![Description of the image](images/brand/logo.webp "right")   small image floated right
 
 {{< callout >}}An important highlighted note.{{< /callout >}}
 ```
