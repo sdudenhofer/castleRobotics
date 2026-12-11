@@ -1,5 +1,7 @@
 # Sponsors shown on the home page and the "Our Sponsors" page, in this order.
 # To add a sponsor: put the logo in assets/images/sponsors/ and add an entry below.
+# level: Bronze (small logo), Silver (medium), Gold (large) or Platinum (extra large).
+# Logos are grouped by level, highest first; sponsors with no level show at the standard size.
 sponsors:
   - name: Toyota Indiana
     logo: images/sponsors/toyota.jpg

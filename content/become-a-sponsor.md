@@ -7,7 +7,7 @@ lead: "Our team's success depends on sponsor support."
 levels:
   - name: Bronze
     amount: "$500 – $999"
-    logo_size: Logo
+    logo_size: Small logo
     benefits:
       - Logo on robot, pit display, team shirts, website and marketing materials
       - Social media recognition
@@ -16,7 +16,7 @@ levels:
       - Invitation to the season Kickoff Event
   - name: Silver
     amount: "$1,000 – $4,999"
-    logo_size: Larger logo
+    logo_size: Medium logo
     benefits:
       - Everything in Bronze
       - Opportunity for an in-person robot demonstration

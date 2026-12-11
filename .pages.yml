@@ -22,6 +22,7 @@ content:
           - { name: name, label: Company name, type: string, required: true }
           - { name: logo, label: Logo, type: image, required: true, options: { path: assets/images/sponsors } }
           - { name: url, label: Website, type: string }
+          - { name: level, label: Sponsorship level (sets logo size), type: select, options: { values: [Bronze, Silver, Gold, Platinum] } }
 
   - name: team
     label: Our Team

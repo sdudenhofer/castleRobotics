@@ -43,7 +43,7 @@ Always give images a real description. Screen readers read it aloud, and search 
 
 ### Common tasks
 
-- **Add a sponsor:** put the logo in `assets/images/sponsors/` (a PNG with a transparent background works best), then add a `- name / logo / url` entry to `data/sponsors.yaml`.
+- **Add a sponsor:** put the logo in `assets/images/sponsors/` (a PNG with a transparent background works best), then add a `- name / logo / url / level` entry to `data/sponsors.yaml`. `level` (Bronze, Silver, Gold or Platinum) sets the logo size.
 - **New season:** add a new entry at the **top** of `seasons:` in `content/seasons.md`, and a new season at the top of `content/awards.md` once the team wins awards.
 - **New school year:** update the officers in `content/new-team.md`, replace the handbook PDF in `static/files/` (and its link in `content/forms.md`), and update `content/calendar.md`.
 - **Spirit wear order:** upload the PDF to `static/files/` and set `order_form: "/files/your-file.pdf"` in `content/spirit-wear.md`.
