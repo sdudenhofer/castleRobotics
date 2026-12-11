@@ -9,5 +9,7 @@
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
-  }
+  },
+  // Required by `wrangler preview`, which Cloudflare runs to build pull request previews.
+  "previews": {}
 }
