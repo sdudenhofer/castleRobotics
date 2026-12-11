@@ -317,17 +317,24 @@ ul, ol { padding: 0; }
 .feature-card p { color: var(--muted); }
 
 /* ---------- Sponsors ---------- */
+.sponsor-tiers { margin: 0 0 2.5rem; display: grid; gap: 1rem; }
 .sponsor-grid {
-  list-style: none; margin: 0 0 2.5rem; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem;
+  --sponsor-col: 180px; --sponsor-card: 120px; --sponsor-logo: 76px;
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(var(--sponsor-col), 100%), 1fr)); gap: 1rem;
 }
+/* Logo size by sponsorship level */
+.sponsor-grid--platinum { --sponsor-col: 340px; --sponsor-card: 200px; --sponsor-logo: 150px; }
+.sponsor-grid--gold     { --sponsor-col: 280px; --sponsor-card: 170px; --sponsor-logo: 120px; }
+.sponsor-grid--silver   { --sponsor-col: 210px; --sponsor-card: 135px; --sponsor-logo: 90px; }
+.sponsor-grid--bronze   { --sponsor-col: 150px; --sponsor-card: 100px; --sponsor-logo: 60px; }
 .sponsor-grid__item a {
-  display: grid; place-items: center; height: 120px; padding: 1.25rem;
+  display: grid; place-items: center; height: var(--sponsor-card); padding: 1.25rem;
   background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
   transition: box-shadow .15s, transform .15s;
 }
 .sponsor-grid__item a:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
-.sponsor-grid__item img { max-height: 76px; width: auto; object-fit: contain; }
+.sponsor-grid__item img { max-height: var(--sponsor-logo); width: auto; object-fit: contain; }
 
 .cta-band {
   display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;

@@ -1,9 +1,33 @@
-<ul class="sponsor-grid">
-  {{ range hugo.Data.sponsors.sponsors }}
-    <li class="sponsor-grid__item">
-      <a href="{{ .url }}" target="_blank" rel="noopener" title="{{ .name }}">
-        {{ partial "img.html" (dict "src" .logo "alt" .name "width" 400 "sizes" "(min-width: 900px) 200px, 40vw") }}
-      </a>
-    </li>
-  {{ end }}
-</ul>
+{{- /*
+  Sponsor logos, grouped by sponsorship level (highest first) so each level
+  gets its own logo size. Within a level, sponsors keep their order from
+  data/sponsors.yaml. Sponsors without a level are shown last at the standard size.
+*/ -}}
+{{- $sponsors := hugo.Data.sponsors.sponsors -}}
+{{- $tiers := slice
+  (dict "level" "platinum" "sizes" "(min-width: 900px) 360px, 90vw")
+  (dict "level" "gold"     "sizes" "(min-width: 900px) 280px, 80vw")
+  (dict "level" "silver"   "sizes" "(min-width: 900px) 220px, 45vw")
+  (dict "level" "bronze"   "sizes" "(min-width: 900px) 160px, 35vw")
+  (dict "level" ""         "sizes" "(min-width: 900px) 200px, 40vw")
+-}}
+<div class="sponsor-tiers">
+  {{- range $tiers }}
+    {{- $tier := . }}
+    {{- $items := slice }}
+    {{- range $sponsors }}
+      {{- if eq (lower (.level | default "")) $tier.level }}{{ $items = $items | append . }}{{ end }}
+    {{- end }}
+    {{- with $items }}
+      <ul class="sponsor-grid{{ with $tier.level }} sponsor-grid--{{ . }}{{ end }}">
+        {{- range . }}
+          <li class="sponsor-grid__item">
+            <a href="{{ .url }}" target="_blank" rel="noopener" title="{{ .name }}">
+              {{ partial "img.html" (dict "src" .logo "alt" .name "width" 800 "sizes" $tier.sizes) }}
+            </a>
+          </li>
+        {{- end }}
+      </ul>
+    {{- end }}
+  {{- end }}
+</div>
