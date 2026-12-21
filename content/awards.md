@@ -7,7 +7,7 @@ award_types:
   - name: Impact Award
     description: "The *FIRST* Impact Award is the most prestigious award at *FIRST*, it honors the team that best represents a model for other teams to emulate and best embodies the mission of *FIRST*."
   - name: Industrial Design Award
-    description: "Celebrates a rookie team’s outstanding success in advancing respect and appreciation for engineering and engineers, both within their school, as well as in their community."
+    description: "Celebrates the team whose machine demonstrates industrial design principles, striking a balance between form, function, and aesthetics."
   - name: Team Spirit Award
     description: "Celebrates extraordinary team “enthusiasm & spirit through exceptional partnership & teamwork furthering the objectives of *FIRST*” through “attitude, appearance, originality, & depth.”"
   - name: Dean's List Award
