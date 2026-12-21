@@ -12,12 +12,20 @@
           <div class="season__col">
             <h3 class="season__label">Game Information</h3>
             {{ range .game_images }}<div class="season__media season__media--contain">{{ partial "img.html" (dict "src" .src "alt" .alt "width" 1200 "sizes" "(min-width: 900px) 540px, 90vw") }}</div>{{ end }}
+            {{ with .game_video }}{{ partial "youtube.html" (dict "id" .id "title" .title) }}{{ end }}
           </div>
           <div class="season__col">
             <h3 class="season__label">{{ .kind | default "Our Robot" }}</h3>
             {{ range .team_images }}<div class="season__media">{{ partial "img.html" (dict "src" .src "alt" .alt "width" 1200 "sizes" "(min-width: 900px) 540px, 90vw") }}</div>{{ end }}
+            {{ with .team_video }}{{ partial "youtube.html" (dict "id" .id "title" .title) }}{{ end }}
           </div>
         </div>
+        {{ with .gallery }}
+          <h3 class="season__label season__label--gallery">Photo Gallery</h3>
+          <div class="gallery gallery--season">
+            {{ range . }}{{ partial "img.html" (dict "src" .src "alt" .alt "width" 800 "sizes" "(min-width: 1100px) 340px, (min-width: 620px) 45vw, 90vw") }}{{ end }}
+          </div>
+        {{ end }}
       </article>
     {{ end }}
   </div>
