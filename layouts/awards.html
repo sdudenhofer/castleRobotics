@@ -3,8 +3,13 @@
 <section class="section">
   <div class="container">
     <h2 class="section__title">FIRST Robotics Awards We've Won</h2>
-    <ul class="badges">
-      {{ range .Params.award_types }}<li class="badge">{{ partial "icon.html" "trophy" }}{{ . }}</li>{{ end }}
+    <ul class="award-types">
+      {{ range .Params.award_types }}
+        <li class="award-type">
+          <h3 class="award-type__name">{{ partial "icon.html" "trophy" }}{{ .name }}</h3>
+          {{ with .description }}<p class="award-type__desc">{{ . | markdownify }}</p>{{ end }}
+        </li>
+      {{ end }}
     </ul>
   </div>
 </section>

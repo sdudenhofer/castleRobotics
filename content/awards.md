@@ -2,17 +2,26 @@
 title: "Awards & Achievements"
 layout: awards
 description: "FIRST Robotics awards and achievements won by Castle Robotics FRC Team 6498."
-# Award types the team has won (shown as badges at the top of the page).
+# Award types the team has won, with what each one recognizes (shown as cards at the top of the page).
 award_types:
-  - Impact Award
-  - Dean's List Award
-  - Woodie Flowers Award
-  - Industrial Design Award
-  - Gracious Professionalism Award
-  - Rookie All-Star Award
-  - Team Spirit Award
-  - Imagery Award
-  - Rookie Inspiration Award
+  - name: Impact Award
+    description: "The *FIRST* Impact Award is the most prestigious award at *FIRST*, it honors the team that best represents a model for other teams to emulate and best embodies the mission of *FIRST*."
+  - name: Industrial Design Award
+    description: "Celebrates a rookie team’s outstanding success in advancing respect and appreciation for engineering and engineers, both within their school, as well as in their community."
+  - name: Team Spirit Award
+    description: "Celebrates extraordinary team “enthusiasm & spirit through exceptional partnership & teamwork furthering the objectives of *FIRST*” through “attitude, appearance, originality, & depth.”"
+  - name: Dean's List Award
+    description: "Celebrates student “leaders who have led their teams & communities to increased awareness for *FIRST* and its mission while achieving personal technical expertise and accomplishment.”"
+  - name: Gracious Professionalism Award
+    description: "Celebrates outstanding demonstration of *FIRST* Core Values such as continuous Gracious Professionalism and working together both on and off the playing field."
+  - name: Imagery Award
+    description: "In honor of Jack Kamen, this award celebrates attractiveness in engineering and outstanding visual aesthetic integration of machine and team appearance."
+  - name: Woodie Flowers Award
+    description: "Recognizes a mentor who does an outstanding job motivating students through communication while challenging them to be clear and succinct in their communication."
+  - name: Rookie All-Star Award
+    description: "Celebrates the rookie team who exemplifies a strong partnership effort & implements the “mission of *FIRST* to inspire students to learn more about science and technology.”"
+  - name: Rookie Inspiration Award
+    description: "Celebrates a rookie team’s outstanding success in advancing respect and appreciation for engineering and engineers, both within their school, as well as in their community."
 # Newest season first. Each award counts toward the home-page counter.
 seasons:
   - season: "2025–2026"
