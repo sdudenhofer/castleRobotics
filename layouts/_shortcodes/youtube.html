@@ -1,0 +1,7 @@
+{{- /* {{< youtube id="VIDEO_ID" title="Video title" >}}  (privacy-enhanced, lazy-loaded 16:9 embed) */ -}}
+{{- $id := .Get "id" | default (.Get 0) -}}
+{{- $title := .Get "title" | default "YouTube video" -}}
+{{- if not $id }}{{ errorf "youtube shortcode: missing video id in %s" .Position }}{{ end -}}
+<div class="embed embed--video">
+  <iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="{{ $title }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
