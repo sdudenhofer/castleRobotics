@@ -26,5 +26,5 @@ competitions:
     note: "Our team must qualify to attend State."
 # Optional: paste a Google Calendar "embed" URL (Settings → Integrate calendar
 # → Embed code → the src="..." value) to show the team calendar on this page.
-calendar_embed: ""
+calendar_embed: "https://calendar.google.com/calendar/embed?src=castlerobotics6498%40gmail.com&ctz=America%2FChicago"
 ---
