@@ -436,7 +436,7 @@ ul, ol { padding: 0; }
 @media (max-width: 520px) { .event { flex-direction: column; } .event__date { flex-direction: row; gap: .5rem; width: auto; height: auto; padding: .4rem .8rem; align-self: flex-start; } }
 
 .embed { position: relative; aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
-.embed--video { aspect-ratio: 16 / 9; margin: 0 0 1.5rem; }
+.embed--video { aspect-ratio: 16 / 9; margin: 0 0 1.5rem; clear: both; }
 .embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
 /* ---------- Join ---------- */
