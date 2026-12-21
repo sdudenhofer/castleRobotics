@@ -9,6 +9,8 @@ description: "Who we are: Castle Robotics FRC Team 6498, our mission, and the FI
 
 Founded in 2016, FRC Team 6498 is located at Castle High School in Newburgh, Indiana. As an award-winning team, we work to cultivate excitement, understanding, passion, and skill in STEAM through the *FIRST* Robotics program. We seek to foster skills in students through teamwork, community outreach, public speaking, critical thinking, and unique experiences while demonstrating Gracious Professionalism in all we do.
 
+{{< youtube id="-iak2GV4dHw" title="6498 Chairman's Video 2022" >}}
+
 ## Our Mission
 
 To create and promote a lasting impact of science and technology for our community with a long-term goal of building a firm foundation for the next generation of STEAM.
@@ -30,3 +32,7 @@ To create and promote a lasting impact of science and technology for our communi
 ### The Ultimate Sport for the Mind
 
 Under strict rules and limited time and resources, teams of high school students are challenged to build industrial-size robots to play a difficult field game in alliance with other teams, while also fundraising to meet their goals, designing a team "brand," and advancing respect and appreciation for STEM within the local community.
+
+{{< youtube id="Jd29kzjclV0" title="About FIRST Robotics Competition (2021)" >}}
+
+{{< youtube id="c5fFT4fBXsY" title="What to Expect at a FIRST Robotics Competition Event" >}}
