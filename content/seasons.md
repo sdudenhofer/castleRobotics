@@ -4,6 +4,7 @@ layout: seasons
 description: "Every FIRST Robotics Competition season for Castle Robotics: the game and our robot."
 # Newest season first. "kind" is the heading for the team photos: "Our Robot" or "Our Season".
 # Optional "gallery" photos are shown in a grid below each season.
+# Optional "game_video" and "team_video" ({id, title}) embed YouTube videos under each column.
 seasons:
   - season: "2026–2027"
     game: BioCore
@@ -12,6 +13,9 @@ seasons:
         alt: FIRST CANOPY season banner
       - src: images/seasons/2027-game-logo.webp
         alt: BIOCORE, the 2027 FIRST Robotics Competition game, presented by Haas
+    game_video:
+      id: boJWcbOxato
+      title: "2026-2027 FIRST CANOPY Season Reveal"
     kind: Our Season
     team_images:
       - src: images/seasons/2027-season.webp
@@ -23,6 +27,9 @@ seasons:
         alt: FIRST AGE season banner
       - src: images/seasons/2026-game-2.jpg
         alt: REBUILT, the 2026 FIRST Robotics Competition game, presented by Haas
+    game_video:
+      id: XLp3fYreLLk
+      title: "2025-2026 FIRST AGE Presented by Qualcomm Season Reveal"
     kind: Our Season
     team_images:
       - src: images/seasons/2026-season.jpg
@@ -45,6 +52,9 @@ seasons:
     game_images:
       - src: images/seasons/2025-game.jpg
         alt: FIRST DIVE season logo
+    game_video:
+      id: zM1wAo4eQzQ
+      title: "2024-2025 FIRST DIVE Presented by Qualcomm Season Reveal"
     kind: Our Robot
     team_images:
       - src: images/seasons/2025-robot.jpg
@@ -67,6 +77,9 @@ seasons:
     game_images:
       - src: images/seasons/2024-game.png
         alt: FIRST Crescendo game logo
+    game_video:
+      id: pTvP165wi3E
+      title: "2023-2024 FIRST IN SHOW presented by Qualcomm: The Future is Yours to Create"
     kind: Our Robot
     team_images:
       - src: images/seasons/2024-robot.jpg
@@ -89,19 +102,50 @@ seasons:
     game_images:
       - src: images/seasons/2023-game.jpg
         alt: FIRST Energize logo
+    game_video:
+      id: m-qwsMmkFwg
+      title: "2022-2023 FIRST ENERGIZE presented by Qualcomm: Innovation Can’t Wait"
     kind: Our Robot
     team_images:
       - src: images/seasons/2023-robot.png
         alt: Monty, the Castle Robotics 2022–2023 robot
+    team_video:
+      id: tmn5TZgv4Aw
+      title: "Castle Robotics FRC 6498 Monty"
+    gallery:
+      - src: images/seasons/2023-gallery-1.jpg
+        alt: Monty, the 2022–2023 Castle Robotics robot, on the field
+      - src: images/seasons/2023-gallery-2.jpg
+        alt: Monty on the charging station with alliance partners during playoffs
+      - src: images/seasons/2023-gallery-3.jpg
+        alt: Monty driving onto the charging station during autonomous
+      - src: images/seasons/2023-gallery-4.jpg
+        alt: Monty balancing on the charging station during a Charged Up match
+      - src: images/seasons/2023-gallery-5.jpg
+        alt: Monty on the charging station with an alliance partner
+      - src: images/seasons/2023-gallery-6.jpg
+        alt: Monty on the field beside another robot during a match
+      - src: images/seasons/2023-gallery-7.jpg
+        alt: Monty reaching toward a scoring grid during a match
+      - src: images/seasons/2023-gallery-8.jpg
+        alt: Monty driving across the field during a Charged Up match
+      - src: images/seasons/2023-gallery-9.jpg
+        alt: Monty with its arm raised beside another robot on the field
   - season: "2021–2022"
     game: Rapid React
     game_images:
       - src: images/seasons/2022-game.png
         alt: FIRST Rapid React game logo
+    game_video:
+      id: LgniEjI9cCM
+      title: "2022 FIRST Robotics Competition RAPID REACT Game Animation"
     kind: Our Robot
     team_images:
       - src: images/seasons/2022-robot.png
         alt: Hank, the Castle Robotics 2021–2022 robot
+    team_video:
+      id: Wkuq2ItxF_4
+      title: "FRC Team 6498 Castle Robotics 2022 - Introducing Hank"
     gallery:
       - src: images/seasons/2022-gallery-1.jpg
         alt: Hank, the 2021–2022 Castle Robotics robot, on the field
